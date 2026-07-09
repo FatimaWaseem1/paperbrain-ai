@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "category": "Statistics",
+    "question": "What is the difference between Type I and Type II error?",
+    "ground_truth": "Type I error is rejecting a true null hypothesis (false positive); Type II is failing to reject a false null hypothesis (false negative).",
+    "expected_keywords": ["Type I", "Type II", "null hypothesis", "false positive"]
+  },
+  {
+    "id": 2,
+    "category": "Statistics",
+    "question": "What does a p-value represent?",
+    "ground_truth": "The probability of observing data as extreme as (or more extreme than) what was observed, assuming the null hypothesis is true.",
+    "expected_keywords": ["p-value", "null hypothesis", "probability"]
+  },
+  {
+    "id": 3,
+    "category": "Statistics",
+    "question": "What is the Central Limit Theorem?",
+    "ground_truth": "The sampling distribution of the sample mean approaches a normal distribution as sample size grows, regardless of the population's original distribution.",
+    "expected_keywords": ["Central Limit Theorem", "sample mean", "normal distribution"]
+  },
+  {
+    "id": 4,
+    "category": "Statistics",
+    "question": "What's the difference between correlation and causation?",
+    "ground_truth": "Correlation means two variables move together; causation means one variable directly influences the other. Correlation alone doesn't prove causation.",
+    "expected_keywords": ["correlation", "causation"]
+  },
+  {
+    "id": 5,
+    "category": "Machine Learning",
+    "question": "What is overfitting?",
+    "ground_truth": "When a model learns noise/patterns specific to training data and fails to generalize to new, unseen data.",
+    "expected_keywords": ["overfitting", "generalize", "training data"]
+  },
+  {
+    "id": 6,
+    "category": "Machine Learning",
+    "question": "What is the bias-variance tradeoff?",
+    "ground_truth": "Bias is error from overly simplistic assumptions; variance is error from sensitivity to training data fluctuations. Reducing one typically increases the other.",
+    "expected_keywords": ["bias", "variance", "tradeoff"]
+  },
+  {
+    "id": 7,
+    "category": "Machine Learning",
+    "question": "What is regularization and why is it used?",
+    "ground_truth": "A technique (e.g., L1/L2 penalties) that adds a constraint to model complexity to reduce overfitting.",
+    "expected_keywords": ["regularization", "L1", "L2", "overfitting"]
+  },
+  {
+    "id": 8,
+    "category": "Machine Learning",
+    "question": "What is cross-validation?",
+    "ground_truth": "A technique to assess model performance by splitting data into multiple train/test folds and averaging results, reducing dependency on a single split.",
+    "expected_keywords": ["cross-validation", "folds", "train", "test"]
+  },
+  {
+    "id": 9,
+    "category": "Machine Learning",
+    "question": "What's the difference between supervised and unsupervised learning?",
+    "ground_truth": "Supervised learning uses labeled data to predict outcomes; unsupervised learning finds patterns/structure in unlabeled data.",
+    "expected_keywords": ["supervised", "unsupervised", "labeled"]
+  },
+  {
+    "id": 10,
+    "category": "Evaluation Metrics",
+    "question": "What is the difference between precision and recall?",
+    "ground_truth": "Precision = TP/(TP+FP), how many predicted positives were correct. Recall = TP/(TP+FN), how many actual positives were captured.",
+    "expected_keywords": ["precision", "recall", "true positive"]
+  },
+  {
+    "id": 11,
+    "category": "Evaluation Metrics",
+    "question": "What is an ROC curve and AUC?",
+    "ground_truth": "ROC plots true positive rate vs. false positive rate at various thresholds; AUC summarizes overall classifier performance as a single number.",
+    "expected_keywords": ["ROC", "AUC", "true positive rate"]
+  },
+  {
+    "id": 12,
+    "category": "Evaluation Metrics",
+    "question": "Why might accuracy be a misleading metric?",
+    "ground_truth": "On imbalanced datasets, a model can achieve high accuracy by just predicting the majority class, while performing poorly on the minority class.",
+    "expected_keywords": ["accuracy", "imbalanced", "majority class"]
+  },
+  {
+    "id": 13,
+    "category": "Data Preprocessing",
+    "question": "Why is feature scaling important?",
+    "ground_truth": "Algorithms like KNN, SVM, and gradient descent-based models are sensitive to feature magnitude; scaling ensures fair contribution from all features.",
+    "expected_keywords": ["feature scaling", "standardization", "gradient descent"]
+  },
+  {
+    "id": 14,
+    "category": "Data Preprocessing",
+    "question": "How do you typically handle missing data?",
+    "ground_truth": "Options include deletion (if minimal), mean/median/mode imputation, or model-based imputation, depending on the missingness pattern and amount.",
+    "expected_keywords": ["missing data", "imputation", "deletion"]
+  },
+  {
+    "id": 15,
+    "category": "Data Preprocessing",
+    "question": "What is one-hot encoding and when is it used?",
+    "ground_truth": "Converts categorical variables into binary columns per category, used so ML models can process non-numeric categorical features.",
+    "expected_keywords": ["one-hot encoding", "categorical"]
+  },
+  {
+    "id": 16,
+    "category": "Deep Learning",
+    "question": "What is a neural network activation function used for?",
+    "ground_truth": "It introduces non-linearity, allowing the network to learn complex patterns rather than just linear combinations of inputs.",
+    "expected_keywords": ["activation function", "non-linearity"]
+  },
+  {
+    "id": 17,
+    "category": "Deep Learning",
+    "question": "What problem does dropout solve?",
+    "ground_truth": "It's a regularization technique that randomly disables neurons during training to prevent overfitting and reduce co-dependency between neurons.",
+    "expected_keywords": ["dropout", "overfitting", "regularization"]
+  },
+  {
+    "id": 18,
+    "category": "SQL",
+    "question": "What's the difference between INNER JOIN and LEFT JOIN?",
+    "ground_truth": "INNER JOIN returns only matching rows from both tables; LEFT JOIN returns all rows from the left table plus matches from the right (NULLs where no match).",
+    "expected_keywords": ["INNER JOIN", "LEFT JOIN"]
+  },
+  {
+    "id": 19,
+    "category": "SQL",
+    "question": "What is GROUP BY used for in SQL?",
+    "ground_truth": "Aggregates rows sharing a common value into summary rows, typically used with aggregate functions like COUNT, SUM, AVG.",
+    "expected_keywords": ["GROUP BY", "aggregate"]
+  },
+  {
+    "id": 20,
+    "category": "MLOps",
+    "question": "What is model drift?",
+    "ground_truth": "The degradation of a model's performance over time as the statistical properties of incoming data change from what it was trained on.",
+    "expected_keywords": ["model drift", "performance", "data distribution"]
+  }
+]

@@ -1,0 +1,9 @@
+streamlit>=1.35.0
+google-generativeai>=0.7.0
+python-dotenv>=1.0.0
+langchain-text-splitters>=0.2.0
+langchain-community>=0.2.0
+faiss-cpu>=1.8.0
+pymupdf>=1.24.0
+scikit-learn>=1.4.0      # for PCA/t-SNE in embedding_visualization.py
+matplotlib>=3.8.0        # for plotting chunking experiment results
