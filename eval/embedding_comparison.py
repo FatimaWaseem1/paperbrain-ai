@@ -18,7 +18,7 @@ import sys
 import time
 import csv
 
-sys.path.append(os.path.join(os.path.dirname(__file__), "..", "src"))
+sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 
 import numpy as np
 import faiss

@@ -18,7 +18,7 @@ import csv
 import sys
 from datetime import datetime
 
-sys.path.append(os.path.join(os.path.dirname(__file__), "..", "src"))
+sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 
 import google.generativeai as genai
 from pdf_assistant.rag_chain import RAGPipeline

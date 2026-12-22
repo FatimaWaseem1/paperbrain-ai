@@ -8,7 +8,7 @@ Run with:
 import sys
 import os
 
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from pdf_assistant.chunking import chunk_pages, preprocess_text
 

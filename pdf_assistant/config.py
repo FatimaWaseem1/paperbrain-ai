@@ -23,7 +23,7 @@ class Settings:
 
     gemini_api_key: str = os.environ.get("GEMINI_API_KEY", "")
 
-    chat_model: str = os.environ.get("CHAT_MODEL", "gemini-2.0-flash")
+    chat_model: str = os.environ.get("CHAT_MODEL", "gemini-3.6-flash")
     embedding_model: str = os.environ.get("EMBEDDING_MODEL", "models/gemini-embedding-001")
 
     chunk_size: int = int(os.environ.get("CHUNK_SIZE", 800))

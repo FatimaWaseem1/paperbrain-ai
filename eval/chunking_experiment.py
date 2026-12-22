@@ -12,7 +12,7 @@ import os
 import sys
 import csv
 
-sys.path.append(os.path.join(os.path.dirname(__file__), "..", "src"))
+sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 
 import matplotlib.pyplot as plt
 from pdf_assistant.rag_chain import RAGPipeline

@@ -2,7 +2,7 @@
 AI PDF Chat Assistant — Streamlit entry point.
 
 Run from the project root with:
-    streamlit run src/pdf_assistant/app.py
+    streamlit run pdf_assistant/app.py
 """
 
 import sys

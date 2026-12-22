@@ -42,7 +42,7 @@ def embed_batch(texts: List[str], api_key: str, model: str = "models/text-embedd
     return [embed_text(t, api_key, model, task_type) for t in texts]
 
 
-def generate_content(prompt: str, api_key: str, model: str = "gemini-2.0-flash",
+def generate_content(prompt: str, api_key: str, model: str = "gemini-3.6-flash",
                       temperature: float = 0.3, max_output_tokens: int = 1024) -> str:
     """Single-turn generation call (used for summary/quiz/MCQ/explain, which
     don't need multi-turn chat memory the way Q&A chat does)."""
