@@ -24,8 +24,11 @@ st.set_page_config(page_title=settings.app_title, page_icon=settings.app_icon, l
 # ---------------------------------------------------------------------------
 with st.sidebar:
     st.header("⚙️ Settings")
-    api_key = st.text_input("Gemini API Key", value=settings.gemini_api_key, type="password",
+    entered_key = st.text_input("Gemini API Key", type="password",
+                                placeholder="Using the app's key" if settings.gemini_api_key else "",
                              help="Get a free key at https://aistudio.google.com/app/apikey")
+    # Never prefill the box: visitors could reveal a deployed key
+    api_key = entered_key or settings.gemini_api_key
     chunk_size = st.number_input("Chunk size", 200, 2000, settings.chunk_size, step=50)
     chunk_overlap = st.number_input("Chunk overlap", 0, 500, settings.chunk_overlap, step=25)
     top_k = st.slider("Top-K retrieved chunks", 1, 10, settings.top_k)
