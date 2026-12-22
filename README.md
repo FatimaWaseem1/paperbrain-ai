@@ -1,5 +1,7 @@
 # PaperBrain AI
 
+**[Try the live demo](https://fatima-paperbrain.streamlit.app)** You need your own free Gemini API key to use it. It may take a minute to wake up.
+
 Upload PDFs and chat with their content, get summaries, quizzes, MCQs, and
 plain-language explanations — powered by a Retrieval-Augmented Generation
 (RAG) pipeline using Gemini (free tier) + FAISS.
